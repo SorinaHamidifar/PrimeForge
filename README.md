@@ -1,7 +1,7 @@
 # ==========================================
 # Project: IdeaSmith
 # Description:
-# A place where raw ideas are forged into pol
+# A place where raw ideas are forged into polish
 # through experimentation, learning, and continuous improvement.
 # ==========================================
 
