@@ -17,7 +17,7 @@ from core.improvement import ImprovementEngine
 
 def run():
     print("🔥 IdeaSmith Activated")
-    print("🧪 Experimentation | 📚 Learning | 🔄 Con
+    print("🧪 Experimentation | 📚 Learning | 🔄 Contin
 
     forge = ExperimentForge()
     improve = ImprovementEngine()
